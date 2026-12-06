@@ -1,24 +1,79 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>ИмиджСервис · Тула, Пролетарская улица, 127/1</title><link rel="stylesheet" href="../assets/style.css"></head>
-<body class="electric" id="top">
-<header class="site-header"><div class="wrap header-row">
-<a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">ИМ</span>ИмиджСервис</a>
-<nav aria-label="Навигация"><a href="#services">Услуги</a><a href="#contact">Контакты</a></nav>
-<a class="header-phone" href="tel:+74872792372">+7 (4872) 79-23-72</a>
-</div></header>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>ИмиджСервис — автоэлектрика в Туле</title>
+<style>
+:root{--ink:#182526;--paper:#f6f4ed;--gold:#ffcb54;--line:#c7cbc2;--muted:#485553;--dark:#112527}
+*{box-sizing:border-box}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 "Segoe UI",Arial,sans-serif}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible,summary:focus-visible{outline:3px solid #e08a00;outline-offset:4px}
+.wrap{width:min(1180px,calc(100% - 80px));margin:auto}
+header{background:var(--dark);color:white;border-bottom:1px solid #466060}
+.bar,.actions,nav{display:flex;align-items:center;gap:24px}.bar{min-height:76px;justify-content:space-between}
+.brand{font-weight:780;letter-spacing:-.045em;font-size:25px;text-decoration:none;display:inline-flex;align-items:center;gap:10px}
+.mark{display:inline-block;width:19px;height:26px;background:var(--gold);clip-path:polygon(55% 0,98% 0,66% 38%,100% 38%,18% 100%,37% 55%,0 55%)}
+nav a,.headphone{text-decoration:none;font-size:15px;font-weight:600}
+nav a:hover,.headphone:hover{text-decoration:underline}
+.hero{background:var(--dark);color:#fff;padding:44px 0 52px}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:clamp(30px,5vw,82px)}
+.place{color:#bcd6d1;font-weight:650;font-size:15px;margin:0 0 19px}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(44px,6.3vw,92px);letter-spacing:-.065em;line-height:.98;font-weight:750}
+h1 span{color:var(--gold)}
+.lead{font-size:clamp(18px,1.6vw,23px);max-width:440px;margin:22px 0 28px;color:#e0ece8;line-height:1.45}
+.actions{gap:18px;flex-wrap:wrap}
+.cta{background:var(--gold);color:#192522;font-weight:720;padding:13px 20px;border-radius:6px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;min-height:48px}
+.cta:hover{background:#ffda80}
+.route{font-weight:650;font-size:16px;padding:9px 0}
+figure{position:relative}
+figure img{display:block;width:100%;height:auto;aspect-ratio:1.29;object-fit:cover;border-radius:12px}
+figcaption{position:absolute;bottom:10px;right:12px;font-size:11px;color:white;background:#142423da;padding:2px 7px;border-radius:3px}
+.services,.contacts{padding:60px 0}
+.content-grid{display:grid;grid-template-columns:.85fr 1.5fr;gap:60px}
+h2{font-size:clamp(32px,4vw,56px);line-height:1.05;letter-spacing:-.05em}
+.sub{color:var(--muted);margin-top:13px;max-width:295px}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:clamp(19px,2.1vw,28px);font-weight:650;letter-spacing:-.025em;list-style:none;padding:17px 0}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:#43605d;line-height:1;font-size:25px}
+details[open] summary:after{content:"−"}
+.detail{color:var(--muted);max-width:600px;padding:0 0 20px}
+.detail a{display:inline-block;margin-top:10px;font-weight:650;color:var(--ink)}
+.contacts{background:#dce7e2}.contact-info{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+h3{font-size:15px;color:#42615a;margin-bottom:7px}
+.address{font-style:normal;font-weight:650}
+footer{padding:20px 0;font-size:13px;color:var(--muted)}
+@media(max-width:760px){
+.wrap{width:calc(100% - 36px)}.bar{min-height:60px;gap:10px}.brand{font-size:22px}nav{gap:14px}nav a{font-size:14px}.headphone{display:none}
+.hero{padding:30px 0}.hero-grid,.content-grid{grid-template-columns:1fr;gap:25px}
+h1{font-size:clamp(43px,11vw,68px)}.lead{margin:15px 0 19px;font-size:18px}.place{margin-bottom:12px}
+figure img{aspect-ratio:2.25;object-position:50% 45%}.actions{gap:16px}.services,.contacts{padding:38px 0}
+.contact-info{grid-template-columns:1fr;gap:18px}.sub{max-width:none}
+}
+@media(max-width:365px){.brand{font-size:19px}nav{gap:10px}.cta{padding-inline:14px}}
+</style>
+</head>
+<body id="top">
+<header><div class="wrap bar"><a class="brand" href="#top"><i class="mark" aria-hidden="true"></i>ИмиджСервис</a><nav aria-label="Навигация"><a href="#services">Услуги</a><a href="#contacts">Контакты</a></nav><a class="headphone" href="tel:+74872792372">+7 (4872) 79-23-72</a></div></header>
 <main>
-<section class="hero" aria-labelledby="title"><div class="wrap hero-grid">
-<div><div class="tag">Демонстрационный сайт</div><h1 id="title">Автоэлектрика на Пролетарской</h1>
-<p class="lead">Позвоните, чтобы договориться о проверке электрооборудования или установке сигнализации.</p><p class="place">Тула, Пролетарская улица, 127/1</p>
-<div class="actions"><a class="button primary" href="tel:+74872792372">Позвонить</a></div></div>
-<figure class="photo"><img src="../assets/service.jpg" alt="" width="1280" height="1000"><figcaption>Иллюстративное фото</figcaption></figure>
-</div></section>
-<section class="section" id="services"><div class="wrap"><div class="section-head"><h2 class="section-title">Услуги</h2><p>Стоимость и время приёма можно уточнить по телефону.</p></div>
-<div class="cards"><article class="card"><h3>Автоэлектрика</h3></article><article class="card"><h3>Ремонт стартеров</h3></article><article class="card"><h3>Ремонт генераторов</h3></article><article class="card"><h3>Установка сигнализации</h3></article></div>
-</div></section>
-<section class="contact" id="contact"><div class="wrap"><div><h2 class="section-title">Контакты</h2><p>Тула, Пролетарская улица, 127/1</p>
-<p><a class="contact-phone" href="tel:+74872792372">+7 (4872) 79-23-72</a></p><p>Пн–сб 09:00–20:00, вс 09:00–18:00</p></div>
-<div class="actions"><a class="button " href="tel:+74872792372">Позвонить</a><a class="button secondary" href="https://yandex.ru/maps/?mode=routes&amp;rtext=~%D0%A2%D1%83%D0%BB%D0%B0%2C%20%D0%9F%D1%80%D0%BE%D0%BB%D0%B5%D1%82%D0%B0%D1%80%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%20127%2F1&amp;rtt=auto">Построить маршрут</a></div></div></section>
-</main>
-<footer class="site-footer"><div class="wrap"><p>Демонстрационный сайт для «ИмиджСервис».</p></div></footer>
+<section class="hero"><div class="wrap hero-grid"><div>
+<p class="place">Тула · Пролетарская улица, 127/1</p>
+<h1>Автоэлектрика<br><span>в Туле</span></h1>
+<p class="lead">Ремонт стартеров и генераторов, установка сигнализаций. Уточните стоимость и время приёма по телефону.</p>
+<div class="actions"><a class="cta" href="tel:+74872792372">Позвонить в сервис</a><a class="route" href="https://yandex.ru/maps/?mode=routes&amp;rtext=~%D0%A2%D1%83%D0%BB%D0%B0%2C%20%D0%9F%D1%80%D0%BE%D0%BB%D0%B5%D1%82%D0%B0%D1%80%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%20127%2F1&amp;rtt=auto">Как доехать ↗</a></div>
+</div><figure><img src="../assets/service.jpg" width="1280" height="1000" alt=""><figcaption>Иллюстративное фото</figcaption></figure></div></section>
+<section class="services" id="services"><div class="wrap content-grid"><div><h2>С чем помочь?</h2><p class="sub">Выберите работу, чтобы посмотреть, что уточнить при записи.</p></div>
+<div>
+<details><summary>Ремонт стартера</summary><div class="detail"><p>Расскажите, что происходит при попытке запуска: слышен щелчок, стартер крутит медленно или совсем не реагирует. Назовите марку и модель автомобиля.</p><a href="tel:+74872792372">Обсудить ремонт стартера</a></div></details>
+<details><summary>Ремонт генератора</summary><div class="detail"><p>Если горит индикатор аккумулятора, уточните, когда он появляется — сразу после запуска или уже в дороге. Эти детали помогут мастеру понять ваше обращение.</p><a href="tel:+74872792372">Позвонить по поводу генератора</a></div></details>
+<details><summary>Установка сигнализации</summary><div class="detail"><p>Подготовьте марку, модель и год автомобиля. Если сигнализация уже куплена, назовите её модель, чтобы уточнить возможность установки.</p><a href="tel:+74872792372">Уточнить установку</a></div></details>
+<details><summary>Другой вопрос по автоэлектрике</summary><div class="detail"><p>Опишите, какое оборудование перестало работать и при каких условиях проявляется проблема. По телефону можно уточнить, возьмётся ли мастер за вашу задачу.</p><a href="tel:+74872792372">Задать вопрос мастеру</a></div></details>
+</div></div></section>
+<section class="contacts" id="contacts"><div class="wrap content-grid"><div><h2>Как нас найти</h2></div><div class="contact-info"><div><h3>Адрес мастерской</h3><address class="address">Тула, Пролетарская улица, 127/1</address><a class="route" href="https://yandex.ru/maps/?mode=routes&amp;rtext=~%D0%A2%D1%83%D0%BB%D0%B0%2C%20%D0%9F%D1%80%D0%BE%D0%BB%D0%B5%D1%82%D0%B0%D1%80%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%20127%2F1&amp;rtt=auto">Построить маршрут ↗</a></div><div><h3>Телефон и часы работы</h3><a href="tel:+74872792372"><b>+7 (4872) 79-23-72</b></a><p>Пн–сб 09:00–20:00<br>Вс 09:00–18:00</p></div></div></div></section>
+</main><footer><div class="wrap">Демонстрационная страница для «ИмиджСервис»</div></footer>
 </body></html>
